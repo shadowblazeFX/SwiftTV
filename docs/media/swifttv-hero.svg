@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="SwiftTV — Ultra-Fast Android TV &amp; Google TV Launcher">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="52%" stop-color="#0B1221"/>
+      <stop offset="100%" stop-color="#06141C"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="24%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="78%" cy="68%" r="46%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="prismTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="prismBot" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="55%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="wordmark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="28" fill="url(#glowA)"/>
+  <rect width="1200" height="320" rx="28" fill="url(#glowB)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="27" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+
+  <!-- Sculpted S Prism Icon -->
+  <g transform="translate(152, 82)">
+    <rect width="156" height="156" rx="38" fill="#0F172A" stroke="rgba(255,255,255,0.18)" stroke-width="2"/>
+    <path d="M114 44 C114 34 102 28 84 28 C58 28 42 41 42 58 C42 74 56 81 80 86 L92 89 C104 92 108 97 108 103 C108 111 98 117 82 117 C66 117 54 111 46 104 L36 119 C47 128 63 133 82 133 C110 133 128 120 128 101 C128 84 114 76 89 70 L77 67 C66 64 62 60 62 54 C62 47 70 43 83 43 C95 43 104 47 110 52 Z" fill="url(#prismTop)"/>
+    <path d="M89 70 L77 67 C94 74 108 82 108 103 C108 111 98 117 82 117 C66 117 54 111 46 104 L36 119 C47 128 63 133 82 133 C110 133 128 120 128 101 C128 84 114 76 89 70 Z" fill="url(#prismBot)" opacity="0.92"/>
+  </g>
+
+  <!-- Wordmark & Tagline -->
+  <text x="346" y="156" font-family="Outfit, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="82" font-weight="700" letter-spacing="-2" fill="url(#wordmark)">SwiftTV</text>
+  <text x="350" y="204" font-family="Outfit, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="400" letter-spacing="0.4" fill="rgba(226,232,240,0.82)">Zero-dependency, ad-free Android TV &amp; Google TV Launcher</text>
+
+  <!-- Minimal Feature Spec Row -->
+  <g transform="translate(350, 232)" font-family="Outfit, Inter, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#7DD3FC">
+    <text x="0" y="18">~300 KB PURE JAVA</text>
+    <text x="164" y="18" fill="rgba(255,255,255,0.28)">•</text>
+    <text x="184" y="18" fill="#34D399">ADB-FREE IPTV DIAL PAD</text>
+    <text x="394" y="18" fill="rgba(255,255,255,0.28)">•</text>
+    <text x="414" y="18" fill="#E2E8F0">4 HOME MODES &amp; FIFO RAM CAP</text>
+  </g>
+</svg>
