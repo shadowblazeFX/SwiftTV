@@ -33,7 +33,7 @@
   <img src="docs/media/swifttv-demo.gif" alt="SwiftTV Live Demo — Home Screen, Control Center, Apple TV Mode, Custom Dock Colours, and ADB-Free IPTV Dial Pad" width="92%" />
   <br />
   <sub>
-    <em>Recorded directly from SwiftTV: Home Screen → Control Center &amp; FIFO RAM Limit → Apple TV Mode &amp; Emerald Dock → Floating D-Pad IPTV Dial Pad (Tap &amp; 5-Grid) → Home Weather &amp; Compact Recent Apps</em>
+    <em>Recorded directly from SwiftTV: Home Screen → Control Center &amp; FIFO RAM Limit → Apple TV Mode &amp; Emerald Dock → Floating D-Pad IPTV Dial Pad (Tap &amp; Simple Box) → Home Weather &amp; Compact Recent Apps</em>
     <br />
     📹 <a href="docs/media/swifttv-demo.mp4">Watch full-resolution MP4 Demo Video</a>
   </sub>
@@ -87,9 +87,9 @@
 | **⚡ Ultra-Light · ~300 KB** | Zero heavy runtime libraries, cached Outfit fonts, O(1) menu focus, and minimal RAM footprint—silky smooth even on 1 GB–2 GB streaming sticks. |
 | **🏠 4 Home Modes** | **Normal** (clean shelves + Bing wallpaper), **Apple TV** (instant per-app channel shelves with multi-channel switching), **Ultra Fast** (zero-bloat speed), and **Custom** (toggle every module individually). |
 | **🎨 9 Live Dock Colours & 5 Effects** | Real-time dock themes (`Glass`, `Obsidian`, `Midnight`, `Emerald`, `Crimson`, `Violet`, `Amber`, `Frost`, `App sync`), 3 dock styles, cyclic Neon focus ring, and 5 effect presets (**Swift · Fastest** default). |
-| **📺 ADB-Free IPTV Dial Pad** | Dual-mode floating D-pad number pad (**D-Pad Tap** &amp; **5-Center Fast Grid**) powered by LeanKeyboard's IME bridge—zero ADB, zero root, 0 MB idle RAM when closed. |
-| **🧹 Forced FIFO RAM Cap & Recents** | Automatically force-clears the **very 1st (oldest) opened app** once you exceed your set background limit (default: **2 apps, Rec.**). Double-tap **Home** for compact full-width Recent Apps (`Up` dismisses one by one). |
-| **🌤️ Top-Bar Weather & Pro Wi-Fi** | Press **Left** from Control Center to open hourly/daily Weather directly from Home. Minimal Wi-Fi icon drops upper arcs on weak signal and displays a clean monochrome `/` slash when unavailable. |
+| **📺 ADB-Free IPTV Dial Pad** | Compact (1/3-smaller) dual-mode floating D-pad number pad (**D-Pad Tap** &amp; symbol-only **Simple Box** `123 / 456 / 789 / ★ 0 ↵`) powered by LeanKeyboard's IME bridge—zero ADB, zero root, 0 MB idle RAM when closed. |
+| **🧹 Forced FIFO RAM Cap & Recents** | Automatically force-clears the **very 1st (oldest) opened app** once you exceed your set background limit (default: **2 apps, Rec.**), while protecting active LeanKeyboard IME. Double-tap **Home** for compact full-width Recent Apps (`Up` dismisses one by one). |
+| **🌤️ Top-Bar Weather & Pro Wi-Fi** | Press **Left** from Control Center to open hourly/daily Weather directly from Home. Pro Wi-Fi icon glows **emerald green** on strong signal/Ethernet, **warm orange** on fair/weak signal (upper arcs hidden when weak), and shows a crisp monochrome `/` slash when offline. |
 | **🗂️ Smart Categories & All Apps** | Hold **OK** on any app to move, hide, uninstall, or assign a category (`Streaming`, `Live TV`, `Games`, `Tools`), with an auto-hiding sliding All Apps button. |
 | **🔄 Built-in Self-Updater & Backup** | Verified GitHub Releases self-updater (`SwiftTV settings → Updates`) plus 1-click local JSON backup/restore (`Downloads/SwiftTV-backup.json`). |
 
@@ -104,7 +104,7 @@ Modern TV &amp; streaming remotes omit physical `0–9` buttons. **SwiftTV** sol
 <table>
   <tr>
     <th width="50%">Mode 1: D-Pad Tap Mode (Default)</th>
-    <th width="50%">Mode 2: 5-Center Fast Grid</th>
+    <th width="50%">Mode 2: Simple Box (1–9, ★, 0, ↵)</th>
   </tr>
   <tr>
     <td>
@@ -121,8 +121,8 @@ Modern TV &amp; streaming remotes omit physical `0–9` buttons. **SwiftTV** sol
       <pre>  1   2   3
   4  [5]  6
   7   8   9
-      0</pre>
-      <sub>Cursor stays anchored on <strong>5</strong>: fast strokes like <code>↓↓ = 0</code>, <code>◀▲ = 1</code>, <code>▶▲ = 3</code>, <code>◀▼ = 7</code>, <code>▶▼ = 9</code> fire immediately and snap right back to <strong>5</strong>. Press <strong>Menu / Info</strong> to switch styles live.</sub>
+  ★   0   ↵</pre>
+      <sub>Compact 1/3-smaller symbol-only keypad starting on <strong>5</strong>: navigate freely with D-pad, press <strong>OK</strong> to type digits, <strong>★</strong> to save/cycle favorite channels, and <strong>↵</strong> (or pause briefly) to hide the overlay first and dial each digit smoothly one-by-one. Press <strong>Menu / Info</strong> to switch styles live.</sub>
     </td>
   </tr>
 </table>
@@ -136,10 +136,10 @@ Modern TV &amp; streaming remotes omit physical `0–9` buttons. **SwiftTV** sol
 
 ## 📥 Installation
 
-1. Download **`SwiftTV-v1.3.0.apk`** (or `swifttv.apk`) from the [**Latest Release**](https://github.com/shadowblazeFX/SwiftTV/releases/latest).
+1. Download **`SwiftTV-v1.3.1.apk`** (or `swifttv.apk`) from the [**Latest Release**](https://github.com/shadowblazeFX/SwiftTV/releases/latest).
 2. Install on your Android TV / Google TV using **Downloader**, **Send Files to TV**, USB drive, or ADB:
    ```bash
-   adb install -r SwiftTV-v1.3.0.apk
+   adb install -r SwiftTV-v1.3.1.apk
    ```
 3. Launch **SwiftTV** and complete the short **Finish setup** checklist:
    - Turn on **Settings → Accessibility → SwiftTV** (routes **Home** directly to SwiftTV and enables Turn Off, Recent Apps, Remote Keys, and Dial Pad).
