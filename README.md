@@ -30,10 +30,10 @@
 ## 🎬 Live Demo
 
 <div align="center">
-  <img src="docs/media/swifttv-demo.gif" alt="SwiftTV v1.4.4 Live Demo — Refined 1/5 Setup Sidebar with Connect ADB Auto-Setup & Turn Off ADB, Control Center, AerialViews Screensaver Preview, Apple tvOS Slate Weather, Apple TV Mode, and Simple Box IPTV Dial Pad" width="92%" />
+  <img src="docs/media/swifttv-demo.gif" alt="SwiftTV v1.4.5 Live Demo — Refined 1/5 Setup Sidebar with Connect ADB Auto-Setup & Turn Off ADB, Control Center, AerialViews Screensaver Preview, Apple tvOS Slate Weather, Apple TV Mode, and Simple Box IPTV Dial Pad" width="92%" />
   <br />
   <sub>
-    <em>Captured directly from SwiftTV v1.4.4: Home Screen → Control Center (Setup &amp; Settings at Top) → Refined tvOS Obsidian 1/5 Setup Sidebar (Connect ADB Auto-Provision + Turn Off ADB) → AerialViews Screensaver Preview (0 MB Idle RAM) → Redesigned Apple tvOS Slate Weather → Simple Box IPTV Dial Pad</em>
+    <em>Captured directly from SwiftTV v1.4.5: Home Screen → Control Center (Setup &amp; Settings at Top) → Refined tvOS Obsidian 1/5 Setup Sidebar (Connect ADB Auto-Provision + Turn Off ADB) → AerialViews Screensaver Preview (0 MB Idle RAM) → Redesigned Apple tvOS Slate Weather → Simple Box IPTV Dial Pad</em>
     <br />
     📹 <a href="docs/media/swifttv-demo.mp4">Watch full-resolution 720p MP4 Demo Video</a>
   </sub>
@@ -137,10 +137,10 @@ Modern TV &amp; streaming remotes omit physical `0–9` buttons. **SwiftTV** inc
 
 ## 📥 Installation
 
-1. Download **`SwiftTV-v1.4.4.apk`** (or `swifttv.apk`) from the [**Latest Release**](https://github.com/shadowblazeFX/SwiftTV/releases/latest).
+1. Download **`SwiftTV-v1.4.5.apk`** (or `swifttv.apk`) from the [**Latest Release**](https://github.com/shadowblazeFX/SwiftTV/releases/latest).
 2. Install on your Android TV / Google TV using **Downloader**, **Send Files to TV**, USB drive, or ADB:
    ```bash
-   adb install -r SwiftTV-v1.4.4.apk
+   adb install -r SwiftTV-v1.4.5.apk
    ```
 3. Launch **SwiftTV** and breeze through the fast **1/5 Setup Sidebar** (press **OK** on **Continue** to move right through, or press **Up** to customize any step; choose **Maybe later** anytime):
    - Tap **Connect ADB** to trigger Android's official ***"Allow USB debugging?"*** popup right on your TV—SwiftTV automatically sets Default Home, disables the stock launcher (restorable in Step 6), enables Accessibility, sets Screensaver + 0.5× speed, and then highlights **Turn off ADB** so you can lock debugging back off in 1 click.
