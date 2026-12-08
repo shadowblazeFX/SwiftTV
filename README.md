@@ -7,20 +7,20 @@
 [![GitHub Stars](https://img.shields.io/github/stars/shadowblazeFX/SwiftTV?style=for-the-badge&logo=github&color=38BDF8&labelColor=0F172A)](https://github.com/shadowblazeFX/SwiftTV/stargazers)
 [![Latest Release](https://img.shields.io/github/v/release/shadowblazeFX/SwiftTV?style=for-the-badge&logo=android&color=34D399&labelColor=0F172A)](https://github.com/shadowblazeFX/SwiftTV/releases/latest)
 [![Total Downloads](https://img.shields.io/github/downloads/shadowblazeFX/SwiftTV/total?style=for-the-badge&color=818CF8&labelColor=0F172A)](https://github.com/shadowblazeFX/SwiftTV/releases)
-[![APK Size](https://img.shields.io/badge/APK_Size-~320_KB-0EA5E9?style=for-the-badge&labelColor=0F172A)](https://github.com/shadowblazeFX/SwiftTV/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK_Size-~300_KB-0EA5E9?style=for-the-badge&labelColor=0F172A)](https://github.com/shadowblazeFX/SwiftTV/releases/latest)
 [![Android TV](https://img.shields.io/badge/Android_TV-8.0%2B-14B8A6?style=for-the-badge&logo=android&labelColor=0F172A)](https://github.com/shadowblazeFX/SwiftTV/releases/latest)
 
 <h3>
   <a href="#-live-demo">Demo</a> •
   <a href="#-screenshots">Screenshots</a> •
   <a href="#-key-features">Features</a> •
-  <a href="#-simple-box-iptv-dial-pad">IPTV Dial Pad</a> •
+  <a href="#-adb-free-iptv-dial-pad">IPTV Dial Pad</a> •
   <a href="#-installation">Install</a> •
   <a href="#-credits">Credits</a>
 </h3>
 
 <p>
-  <strong>SwiftTV</strong> is an ultra-lightweight, zero-bloat, ad-free Android TV &amp; Google TV home screen engineered for instant responsiveness, tvOS-grade polish, FIFO background RAM control, fullscreen tvOS Weather, and ADB-free IPTV number dialing.
+  <strong>SwiftTV</strong> is an ultra-lightweight, zero-bloat, ad-free Android TV &amp; Google TV home screen engineered for instant responsiveness, interactive Apple tvOS Weather, a cinema 2-column First-Time Setup Studio, FIFO background RAM control, and ADB-free IPTV number dialing.
 </p>
 
 </div>
@@ -30,12 +30,12 @@
 ## 🎬 Live Demo
 
 <div align="center">
-  <img src="docs/media/swifttv-demo.gif" alt="SwiftTV Live Demo — Home Screen, Control Center, Apple TV Mode, Custom Dock Colours, and ADB-Free IPTV Dial Pad" width="92%" />
+  <img src="docs/media/swifttv-demo.gif" alt="SwiftTV v1.4.1 Live Demo — Real Movie & Series Shelves, Interactive tvOS Weather, Cinema 2-Column Setup Studio, Control Center, Apple TV Mode, and Simple Box IPTV Dial Pad" width="92%" />
   <br />
   <sub>
-    <em>SwiftTV in action: Home Screen → Control Center &amp; FIFO RAM Limit → Apple TV Mode &amp; Emerald Dock → Compact Simple Box IPTV Dial Pad → Weather &amp; Recent Apps</em>
+    <em>Captured directly from SwiftTV v1.4.1: Home Screen (Continue · Trending · New in India) → Interactive tvOS Weather &amp; Built-in City Picker → Control Center → Cinema 2-Column Setup Studio → Apple TV Mode → Compact Simple Box IPTV Dial Pad</em>
     <br />
-    📹 <a href="docs/media/swifttv-demo.mp4">Watch full-resolution MP4 Demo Video</a>
+    📹 <a href="docs/media/swifttv-demo.mp4">Watch full-resolution 720p MP4 Demo Video</a>
   </sub>
 </div>
 
@@ -46,34 +46,50 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/media/demo-home.png" alt="SwiftTV Home Screen Dark Mode" width="100%" />
+      <img src="docs/media/demo-home.png" alt="SwiftTV Home Screen Dark Cinema Mode" width="100%" />
       <br />
       <strong>Home Screen · Dark Cinema Mode</strong>
       <br />
-      <sub>Clean frosted glass dock with Auto-All-Apps or Cyclic edge navigation, Continue &amp; Trending shelves, live RAM/Storage meters, Bing Picture of the Day, and fullscreen tvOS Weather.</sub>
+      <sub>Clean 6-app frosted glass dock (no right-edge clutter), Continue / Trending / New in India shelves, live RAM &amp; Storage meters, and direct Home Weather access.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="docs/media/demo-control-center.png" alt="SwiftTV Control Center" width="100%" />
+      <img src="docs/media/demo-weather.png" alt="SwiftTV Interactive tvOS Weather" width="100%" />
       <br />
-      <strong>Control Center · Instant ◀ / ▶ Tuning</strong>
+      <strong>Interactive Apple tvOS Weather</strong>
       <br />
-      <sub>Honest RAM cleaner (shows exact clearable MB or <code>0 MB</code>), FIFO Background Apps Limit (Rec. 2), Remote &amp; IPTV pad, Home mode, Effects, Sleep timer, and Bluetooth audio.</sub>
+      <sub>Condition-tinted sky backdrop, D-pad focusable 8-hour strip &amp; 6-day thermal bars with live detail ribbon, built-in 12-city picker, and instant °C / °F toggle.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/media/demo-appletv.png" alt="SwiftTV Apple TV Mode & Custom Dock Colours" width="100%" />
+      <img src="docs/media/demo-setup.png" alt="SwiftTV Cinema 2-Column First-Time Setup Studio" width="100%" />
       <br />
-      <strong>Apple TV Mode &amp; 9 Live Dock Colours</strong>
+      <strong>Cinema 2-Column Setup Studio</strong>
       <br />
-      <sub>Per-app featured channel shelves with multi-channel switching, Day/Night themes, cyclic Neon focus ring, and custom Emerald/Aurora docks.</sub>
+      <sub>Skippable 6-step onboarding with live behind-glass preview: Home Mode, Looks &amp; Dock, Direct TV Screensaver, Accessibility (Recommended), Remote Keys &amp; Dial Pad, and Default Home.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="docs/media/demo-dialpad.png" alt="SwiftTV Compact Simple Box IPTV Dial Pad" width="100%" />
+      <img src="docs/media/demo-control-center.png" alt="SwiftTV Control Center" width="100%" />
       <br />
-      <strong>Simple Box IPTV Dial Pad (No ADB)</strong>
+      <strong>Control Center · Honest Clear RAM &amp; FIFO Cap</strong>
       <br />
-      <sub>Compact symbol-only keypad (<code>123 / 456 / 789 / ★ 0 ↵</code>) powered by LeanKeyboard's IME bridge—type channel numbers inside TiviMate, OTT Navigator &amp; IPTV Smarters without ADB.</sub>
+      <sub>Honest Clear RAM reporting (exact MB reclaimed or <code>0 MB</code> when nothing is clearable), FIFO Background Apps Limit (Rec. 2), Remote &amp; IPTV pad, Effects, and Sleep timer.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/media/demo-appletv.png" alt="SwiftTV Apple TV Mode" width="100%" />
+      <br />
+      <strong>Apple TV Mode &amp; Per-App Channels</strong>
+      <br />
+      <sub>Instant per-app featured channel shelves with multi-channel switching, Day/Night themes, 9 live dock colours, and cyclic Neon focus rings.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/media/demo-dialpad.png" alt="SwiftTV Simple Box IPTV Dial Pad" width="100%" />
+      <br />
+      <strong>Compact Simple Box IPTV Dial Pad</strong>
+      <br />
+      <sub>Symbol-only 1/3-smaller floating keypad (<code>123 / 456 / 789 / ★ 0 ↵</code>) with <code>LEANKEY</code> hardware key injection—dial channels inside TiviMate, OTT Navigator &amp; IPTV Smarters without ADB.</sub>
     </td>
   </tr>
 </table>
@@ -84,22 +100,20 @@
 
 | Area | What SwiftTV Delivers |
 | :--- | :--- |
-| **⚡ Ultra-Light · ~320 KB** | Zero heavy runtime libraries, cached Outfit fonts, O(1) menu focus, and minimal RAM footprint—silky smooth even on 1 GB–2 GB streaming sticks. |
-| **🧭 Skippable First-Time Setup Wizard** | Guided 6-step onboarding (**Home Mode → Looks → Screensaver → Accessibility or ADB *(Accessibility recommended)* → Remote Keys → Default Home Screen**) where every step is 100% skippable and re-openable anytime from **SwiftTV settings → Setup wizard**. |
-| **🏠 4 Home Modes** | **Normal** (clean shelves + Bing wallpaper), **Apple TV** (instant per-app channel shelves with multi-channel switching), **Ultra Fast** (zero-bloat speed), and **Custom** (toggle every module individually). |
-| **🌤️ Fullscreen tvOS Weather** | Press **Left** from Control Center to open a cinematic fullscreen Apple tvOS-style Weather experience featuring an atmospheric sky gradient, sculptural hero temperature, 8-hour frosted strip, 6-day forecast with thermal range bars, and Feels Like / Humidity / Wind / Daylight cards. |
-| **🎨 9 Live Dock Colours &amp; 2 Dock Edge Modes** | Real-time dock themes (`Glass`, `Obsidian`, `Midnight`, `Emerald`, `Crimson`, `Violet`, `Amber`, `Frost`, `App sync`), 3 dock styles, cyclic Neon focus ring, 5 effect presets (**Swift · Fastest** default), and zero right-edge dock clutter—choose **Auto go All Apps** *(default)* or **Cyclic** wrap when pressing Right past the last dock app. |
-| **📺 Simple Box IPTV Dial Pad** | Compact 1/3-smaller symbol-only floating keypad (`123 / 456 / 789 / ★ 0 ↵`) powered by LeanKeyboard's IME bridge—zero ADB, zero root, 0 MB idle RAM when closed. |
-| **🧹 Honest Clear RAM &amp; FIFO Cap** | **Clear RAM now** displays **only** the actual clearable RAM (showing **`0 MB`** when nothing can be cleared). Forced FIFO Background Apps Limit automatically clears the **very 1st (oldest) opened app** beyond your limit (default: **2 apps, Rec.**), while protecting active LeanKeyboard IME. Double-tap **Home** for compact full-width Recent Apps (`Up` dismisses one by one). |
-| **📶 Pro Colour-Coded Wi-Fi** | Glows **emerald green** on strong signal/Ethernet, **warm orange** on fair/weak signal (upper arcs hidden when weak), and shows a crisp monochrome **`/` slash** when offline. |
-| **🗂️ Smart Categories &amp; All Apps** | Hold **OK** on any app to move, hide, uninstall, or assign a category (`Streaming`, `Live TV`, `Games`, `Tools`). |
+| **⚡ Ultra-Light · ~300 KB** | Zero heavy runtime libraries, cached Outfit fonts across every view (including Meters &amp; Screensaver), O(1) cached-drawable focus updates, and minimal RAM usage—fluid even on 1 GB–2 GB streaming sticks. |
+| **🌤️ Interactive tvOS Weather** | Fullscreen Apple tvOS-inspired Weather with condition-tinted sky gradients, built-in 12-city + Auto IP picker, manual **°C / °F / Auto** toggle, D-pad inspectable **8-Hour Strip** (with rain %) &amp; **6-Day Thermal Bars**, and 2×2 atmospheric conditions bento (0 MB idle RAM when closed). |
+| **🎬 2-Column Setup Studio** | Fully skippable 6-step onboarding studio with live preview behind the glass: **Home Mode → Looks &amp; Dock → TV Screensaver (direct TV settings + preview) → Accessibility (Recommended) → Remote &amp; Dial Pad → Default Home**. |
+| **🏠 4 Home Modes &amp; 2 Dock Edge Behaviours** | **Normal**, **Apple TV**, **Ultra Fast**, and **Custom** modes; 9 live dock colours; 3 dock styles; clean dock with no extra right-edge button—choose **Auto go All Apps** (default) or **Cyclic wrap** at the dock edges. |
+| **📺 Simple Box IPTV Dial Pad** | Compact symbol-only floating keypad (`123 / 456 / 789 / ★ 0 ↵`) powered by LeanKeyboard's IME bridge—zero ADB, zero root, 0 MB idle RAM when closed. |
+| **🧹 Honest Clear RAM &amp; FIFO Cap** | **Clear RAM now** reports only the exact MB actually reclaimed (`0 MB` when nothing is clearable). Forced FIFO Background Apps Limit (default: **2 apps, Rec.**) automatically clears the oldest opened app while protecting active LeanKeyboard IME. |
+| **🗂️ Cyclic Categories &amp; Pro Wi-Fi** | Seamless cyclic D-pad wrapping across All Apps categories (`All → Streaming → Live TV → Games → Tools → All`). Pro Wi-Fi indicator glows **emerald green** on strong signal/Ethernet, **warm orange** on fair/weak signal, and shows a crisp `/` slash when offline. |
 | **🔄 Built-in Self-Updater &amp; Backup** | Verified GitHub Releases self-updater (`SwiftTV settings → Updates`) plus 1-click local JSON backup/restore (`Downloads/SwiftTV-backup.json`). |
 
 ---
 
-## 🔢 Simple Box IPTV Dial Pad
+## 🔢 ADB-Free IPTV Dial Pad
 
-Modern TV &amp; streaming remotes omit physical `0–9` buttons. **SwiftTV** replaces them with a single, fast, unobtrusive **Simple Box** floating keypad powered by **LeanKeyboard's zero-ADB IME bridge**:
+Modern TV &amp; streaming remotes omit physical `0–9` buttons. **SwiftTV** includes a single, ultra-clean **Simple Box** floating keypad powered by a **zero-ADB LeanKeyboard IME bridge**:
 
 ```text
   1   2   3
@@ -108,29 +122,27 @@ Modern TV &amp; streaming remotes omit physical `0–9` buttons. **SwiftTV** rep
   ★   0   ↵
 ```
 
-- **Centered on `5`**: Opens right on `5` for 1-hop reach to every digit.
-- **Type with `OK`**: Navigate with D-pad and press **OK** to queue channel digits.
-- **Favorites (`★`)**: Press **★** to save the current channel or cycle through your favorite IPTV channels.
-- **Hide-then-Dial (`↵` or brief pause)**: Press **↵** (or stop typing for `1.15 s`)—the overlay hides first so your IPTV app regains focus cleanly, then dials every digit smoothly one-by-one.
+- Starts centered on **`5`**—navigate with D-pad and press **OK** to queue digits.
+- Tap **`★`** to save or cycle favorite channels.
+- Tap **`↵`** (or pause briefly) to automatically hide the overlay first and dial each digit cleanly one-by-one into your IPTV player.
 
 ### 2-Step Setup for IPTV Apps (No ADB, No Root)
 1. Open **Control Center → Remote &amp; IPTV pad → IPTV key input (LeanKeyboard)**.
 2. Tap **Install from Play Store** (or **Direct APK install (GitHub)** right inside SwiftTV), then tap **Set as default keyboard** and select **LeanKeyboard**.
-3. Tap **Toggle key (Enable / Disable)** and press any spare remote button to summon/dismiss Simple Box inside TiviMate, OTT Navigator, IPTV Smarters, Televizo, Sparkle TV, and more.
+3. Tap **Toggle key (Enable / Disable)** and press any spare remote button to summon/dismiss the Dial Pad inside TiviMate, OTT Navigator, IPTV Smarters, Televizo, Sparkle TV, and more.
 
 ---
 
 ## 📥 Installation
 
-1. Download **`SwiftTV-v1.4.0.apk`** (or `swifttv.apk`) from the [**Latest Release**](https://github.com/shadowblazeFX/SwiftTV/releases/latest).
+1. Download **`SwiftTV-v1.4.1.apk`** (or `swifttv.apk`) from the [**Latest Release**](https://github.com/shadowblazeFX/SwiftTV/releases/latest).
 2. Install on your Android TV / Google TV using **Downloader**, **Send Files to TV**, USB drive, or ADB:
    ```bash
-   adb install -r SwiftTV-v1.4.0.apk
+   adb install -r SwiftTV-v1.4.1.apk
    ```
-3. Launch **SwiftTV** and walk through the skippable **Setup Wizard**:
-   - Pick your **Home mode**, **Looks**, and **Screensaver**.
-   - Enable **Accessibility → SwiftTV** *(recommended)* or use ADB to route **Home** directly to SwiftTV and enable Recent Apps, Remote Keys, and Simple Box Dial Pad.
-   - Set **SwiftTV** as your **Default Home Screen**.
+3. Launch **SwiftTV** and walk through the skippable **First-Time Setup Studio** (you can re-open it anytime under **SwiftTV settings → Setup wizard**):
+   - Turn on **Settings → Accessibility → SwiftTV** (recommended: routes **Home** directly to SwiftTV and enables Turn Off, Recent Apps, Remote Keys, and Dial Pad).
+   - *(Optional)* Set **SwiftTV** as your TV's Screensaver and enable **Notification access** for Watch Next / Now Playing.
 
 > **Google Play Store**: Official Play Store release is planned. Until then, signed release APKs are published exclusively on this repository's [**Releases**](https://github.com/shadowblazeFX/SwiftTV/releases) page.
 
@@ -139,10 +151,9 @@ Modern TV &amp; streaming remotes omit physical `0–9` buttons. **SwiftTV** rep
 <details>
 <summary><strong>❓ FAQ &amp; Quick Tips</strong></summary>
 
+- **How do I inspect hourly/daily Weather or change cities?** Highlight the **Weather** pill on the top-left of Home and press **OK**. Press **D-pad Down** to inspect each hourly slot (with rain %) and 6-day forecast row, or select **City** / **Unit: °C / °F** in the top bar.
 - **How do I open Recent Apps?** Double-press the **Home** button (or open **Control Center → Recent apps**). Press **Up** on any card to clear it immediately.
-- **How do I open the tvOS Weather screen?** Navigate up to the top bar, press **Left** past Control Center to highlight the **Weather** pill, and press **OK**.
-- **How do I switch between Auto go All Apps and Cyclic dock wrap?** Open **SwiftTV settings → Apps &amp; grid → Dock edge**.
-- **Can I re-run the First-Time Setup Wizard later?** Yes—open **SwiftTV settings → Setup wizard** anytime.
+- **How do I re-run First-Time Setup?** Open **SwiftTV settings → Setup wizard** anytime.
 - **How do I go back to my TV's stock home screen?** Uninstall SwiftTV from **Settings → Apps → SwiftTV → Uninstall** (or turn off SwiftTV's Accessibility service).
 - **Does SwiftTV show ads or collect telemetry?** Never. SwiftTV is 100% ad-free and tracker-free.
 
