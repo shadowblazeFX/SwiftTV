@@ -7,7 +7,7 @@
 [![GitHub Stars](https://img.shields.io/github/stars/shadowblazeFX/SwiftTV?style=for-the-badge&logo=github&color=38BDF8&labelColor=0F172A)](https://github.com/shadowblazeFX/SwiftTV/stargazers)
 [![Latest Release](https://img.shields.io/github/v/release/shadowblazeFX/SwiftTV?style=for-the-badge&logo=android&color=34D399&labelColor=0F172A)](https://github.com/shadowblazeFX/SwiftTV/releases/latest)
 [![Total Downloads](https://img.shields.io/github/downloads/shadowblazeFX/SwiftTV/total?style=for-the-badge&color=818CF8&labelColor=0F172A)](https://github.com/shadowblazeFX/SwiftTV/releases)
-[![APK Size](https://img.shields.io/badge/APK_Size-~300_KB-0EA5E9?style=for-the-badge&labelColor=0F172A)](https://github.com/shadowblazeFX/SwiftTV/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK_Size-~310_KB-0EA5E9?style=for-the-badge&labelColor=0F172A)](https://github.com/shadowblazeFX/SwiftTV/releases/latest)
 [![Android TV](https://img.shields.io/badge/Android_TV-8.0%2B-14B8A6?style=for-the-badge&logo=android&labelColor=0F172A)](https://github.com/shadowblazeFX/SwiftTV/releases/latest)
 
 <h3>
@@ -20,7 +20,7 @@
 </h3>
 
 <p>
-  <strong>SwiftTV</strong> is an ultra-lightweight, zero-bloat, ad-free Android TV &amp; Google TV home screen engineered for instant responsiveness, a 1/5-width live Setup Sidebar with direct ADB &amp; Accessibility tools, default low-RAM Aerial screensaver with native preview, 0 MB idle-RAM Auto-Location tvOS Weather, and ADB-free IPTV number dialing.
+  <strong>SwiftTV</strong> is an ultra-lightweight, zero-bloat, ad-free Android TV &amp; Google TV launcher featuring a refined Apple tvOS obsidian-glass 1/5 Setup Sidebar with 1-click native <strong>Connect ADB</strong> system popup pairing, official <strong>AerialViews</strong> Apple TV flyover screensaver with <strong>0 MB idle RAM</strong>, official Google/Android location-backed tvOS Weather, and ADB-free IPTV number dialing.
 </p>
 
 </div>
@@ -30,10 +30,10 @@
 ## 🎬 Live Demo
 
 <div align="center">
-  <img src="docs/media/swifttv-demo.gif" alt="SwiftTV v1.4.2 Live Demo — 1/5 Setup Sidebar, Control Center with Top Settings & Setup, Aerial Screensaver Preview, Auto-Location tvOS Weather, Apple TV Mode, and Simple Box IPTV Dial Pad" width="92%" />
+  <img src="docs/media/swifttv-demo.gif" alt="SwiftTV v1.4.3 Live Demo — Refined 1/5 Setup Sidebar with Connect ADB Popup, Control Center, AerialViews Screensaver Preview, Official-Location tvOS Weather, Apple TV Mode, and Simple Box IPTV Dial Pad" width="92%" />
   <br />
   <sub>
-    <em>Captured directly from SwiftTV v1.4.2: Home Screen → Control Center (Setup &amp; Settings at Top) → 1/5 Live Setup Sidebar (Access &amp; ADB First) → Default Low-RAM Aerial Screensaver Preview → Auto-Location tvOS Weather → Simple Box IPTV Dial Pad</em>
+    <em>Captured directly from SwiftTV v1.4.3: Home Screen → Control Center (Setup &amp; Settings at Top) → Refined tvOS Obsidian 1/5 Setup Sidebar (Connect ADB System Popup + Fast Continue Focus) → AerialViews Screensaver Preview (0 MB Idle RAM) → Auto-Location tvOS Weather → Simple Box IPTV Dial Pad</em>
     <br />
     📹 <a href="docs/media/swifttv-demo.mp4">Watch full-resolution 720p MP4 Demo Video</a>
   </sub>
@@ -53,20 +53,20 @@
       <sub>Clean 6-app frosted glass dock (no right-edge clutter), Continue / Trending / New in India shelves, live RAM &amp; Storage meters, and direct Home Weather access.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="docs/media/demo-weather.png" alt="SwiftTV Interactive Auto-Location tvOS Weather" width="100%" />
+      <img src="docs/media/demo-weather.png" alt="SwiftTV Official-Location tvOS Weather" width="100%" />
       <br />
-      <strong>Auto-Location tvOS Weather (~0 MB Idle RAM)</strong>
+      <strong>Google/Android-Location tvOS Weather (0 MB Idle RAM)</strong>
       <br />
-      <sub>Auto-detects your location via Android LocationManager + keyless HTTPS IP geolocation, D-pad inspectable 8-hour strip &amp; 6-day thermal bars, built-in 12-city picker, instant °C / °F toggle, and zero idle background threads.</sub>
+      <sub>Uses official Android/Google <code>LocationManager</code> (Fused / Network / GPS) + official <code>Geocoder</code> for exact local city &amp; temperature, D-pad inspectable 8-hour strip &amp; 6-day thermal bars, built-in 12-city picker, °C / °F toggle, and zero idle background threads.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/media/demo-setup.png" alt="SwiftTV 1/5 Vertical Setup Sidebar with Live 4/5 Preview" width="100%" />
+      <img src="docs/media/demo-setup.png" alt="SwiftTV Refined 1/5 Vertical Setup Sidebar" width="100%" />
       <br />
-      <strong>1/5 Vertical Setup Sidebar · Live 4/5 Screen</strong>
+      <strong>Refined tvOS 1/5 Setup Sidebar &amp; Connect ADB Popup</strong>
       <br />
-      <sub>Right-anchored 1/5 sidebar leaves the left 4/5 live while customizing: Step 1 Access &amp; ADB (direct Dev Options, TV LAN IP &amp; 1-tap ADB apply), Home Mode, Looks &amp; Dock, Aerial Screensaver (with inline manual TV guide &amp; live preview), Remote &amp; Default Home.</sub>
+      <sub>Apple tvOS neutral obsidian glass with crisp white focus, unobstructed left 4/5 live screen, persistent <strong>Continue</strong> focus for fast setup, calm <strong>Maybe later</strong> footer, stub-safe Accessibility shortcut, and native <strong>Connect ADB</strong> that pops up Android's official <em>"Allow USB debugging?"</em> dialog directly on TV.</sub>
     </td>
     <td width="50%" align="center">
       <img src="docs/media/demo-control-center.png" alt="SwiftTV Control Center with Top Setup & Settings" width="100%" />
@@ -100,15 +100,15 @@
 
 | Area | What SwiftTV Delivers |
 | :--- | :--- |
-| **⚡ Ultra-Light · ~300 KB** | Zero heavy runtime libraries, cached Outfit fonts across every view (including Meters &amp; Screensaver), O(1) cached-drawable focus updates, and minimal RAM usage—fluid even on 1 GB–2 GB streaming sticks. |
-| **🌤️ Auto-Location Weather (~0 MB Idle RAM)** | Auto-detects location via Android `LocationManager` + keyless HTTPS IP fallbacks. Shuts down its worker thread after 5 s idle and releases 100% of overlay views/drawables on close. Includes built-in 12-city picker, °C / °F toggle, and D-pad inspectable 8-hour &amp; 6-day forecasts. |
-| **📐 1/5 Setup Sidebar &amp; Direct ADB** | Right-anchored 1/5 vertical bar keeps the **left 4/5 of the TV live** as you customize. Asks **Access &amp; ADB** in Step 1 (Accessibility recommended, direct Developer Options/Wireless Debugging opener, TV LAN IP, 1-tap ADB auto-apply), with inline **Manual TV Steps** whenever ADB is skipped or a TV blocks Screensaver redirects. |
-| **🌍 Default Low-RAM Aerial Screensaver &amp; Preview** | Open-source-inspired **Aerial** drone flyovers are now default—hardware-decoded 1080p SDR streams via native `SurfaceView` + `MediaPlayer` (~0 Java heap overhead, instant offline ambient fallback) plus a 100% reliable in-app fullscreen **Screensaver Preview** that works on every Android 8–15 TV. |
-| **🎛️ Smart Top Control Center** | **Setup wizard** sits at the very top of Control Center until finished, with **SwiftTV settings** right at the top for 1-click access—followed by honest **Clear RAM now** (`0 MB` when nothing is clearable), FIFO Background Apps Limit (Rec. 2), and instant Screensaver preview. |
-| **🏠 4 Home Modes &amp; 2 Dock Edge Behaviours** | **Normal**, **Apple TV**, **Ultra Fast**, and **Custom** modes; 9 live dock colours; 3 dock styles; clean dock with no extra right-edge button—choose **Auto go All Apps** (default) or **Cyclic wrap** at the dock edges. |
+| **⚡ Ultra-Light · ~310 KB** | Zero external runtime libraries, cached Outfit fonts across every view, O(1) cached-drawable focus updates, and minimal RAM usage—fluid even on 1 GB–2 GB streaming sticks. |
+| **🌍 AerialViews Screensaver (0 MB Idle RAM)** | Default Aerial screensaver streams official [theothernt/AerialViews](https://github.com/theothernt/AerialViews) Apple TV 1080p H.264 flyovers via hardware-decoded `SurfaceView` + `MediaPlayer`, also integrates seamlessly if the standalone AerialViews app is installed, and releases **100% of streams, bitmaps, playlists, and views when stopped (0 MB idle RAM)**. |
+| **📐 Refined tvOS 1/5 Setup & Native Connect ADB** | Neutral obsidian-glass 1/5 right sidebar leaves the **left 4/5 of the TV 100% live**. Focus stays on **Continue** for fast setup with a calm **Maybe later** option. Step 1 features a stub-safe **Accessibility** launcher (no *"No application can handle"* errors) and a native pure-Java **Connect ADB** client that triggers Android TV's official ***"Allow USB debugging?"*** system popup directly on screen. |
+| **🌤️ Google/Android-Location Weather (0 MB Idle RAM)** | Resolves your exact city and local temperature using official Android/Google `LocationManager` (`FUSED_PROVIDER` / `NETWORK_PROVIDER` / `GPS_PROVIDER` with single 5 s live fix) + official `android.location.Geocoder`, removing distant-airport METAR drift and shutting down all worker threads and overlay memory when closed. |
+| **🎛️ Smart Top Control Center** | **Setup wizard** sits at the very top of Control Center until finished, with **SwiftTV settings** right below it—followed by honest **Clear RAM now** (`0 MB` when nothing is clearable), FIFO Background Apps Limit (Rec. 2), and instant Screensaver preview. |
+| **🏠 4 Home Modes & 2 Dock Edge Behaviours** | **Normal**, **Apple TV**, **Ultra Fast**, and **Custom** modes; 9 live dock colours; 3 dock styles; clean dock with no extra right-edge button—choose **Auto go All Apps** (default) or **Cyclic wrap** at the dock edges. |
 | **📺 Simple Box IPTV Dial Pad** | Compact symbol-only floating keypad (`123 / 456 / 789 / ★ 0 ↵`) powered by LeanKeyboard's IME bridge—zero ADB, zero root, 0 MB idle RAM when closed. |
-| **🗂️ Cyclic Categories &amp; Pro Wi-Fi** | Seamless cyclic D-pad wrapping across All Apps categories (`All → Streaming → Live TV → Games → Tools → All`). Pro Wi-Fi indicator glows **emerald green** on strong signal/Ethernet, **warm orange** on fair/weak signal, and shows a crisp `/` slash when offline. |
-| **🔄 Built-in Self-Updater &amp; Backup** | Verified GitHub Releases self-updater (`SwiftTV settings → Updates`) plus 1-click local JSON backup/restore (`Downloads/SwiftTV-backup.json`). |
+| **🗂️ Cyclic Categories & Pro Wi-Fi** | Seamless cyclic D-pad wrapping across All Apps categories (`All → Streaming → Live TV → Games → Tools → All`). Pro Wi-Fi indicator glows **emerald green** on strong signal/Ethernet, **warm orange** on fair/weak signal, and shows a crisp `/` slash when offline. |
+| **🔄 Built-in Self-Updater & Backup** | Verified GitHub Releases self-updater (`SwiftTV settings → Updates`) plus 1-click local JSON backup/restore (`Downloads/SwiftTV-backup.json`). |
 
 ---
 
@@ -136,14 +136,14 @@ Modern TV &amp; streaming remotes omit physical `0–9` buttons. **SwiftTV** inc
 
 ## 📥 Installation
 
-1. Download **`SwiftTV-v1.4.1.apk`** (or `swifttv.apk`) from the [**Latest Release**](https://github.com/shadowblazeFX/SwiftTV/releases/latest).
+1. Download **`SwiftTV-v1.4.3.apk`** (or `swifttv.apk`) from the [**Latest Release**](https://github.com/shadowblazeFX/SwiftTV/releases/latest).
 2. Install on your Android TV / Google TV using **Downloader**, **Send Files to TV**, USB drive, or ADB:
    ```bash
-   adb install -r SwiftTV-v1.4.1.apk
+   adb install -r SwiftTV-v1.4.3.apk
    ```
-3. Launch **SwiftTV** and walk through the skippable **First-Time Setup Studio** (you can re-open it anytime under **SwiftTV settings → Setup wizard**):
-   - Turn on **Settings → Accessibility → SwiftTV** (recommended: routes **Home** directly to SwiftTV and enables Turn Off, Recent Apps, Remote Keys, and Dial Pad).
-   - *(Optional)* Set **SwiftTV** as your TV's Screensaver and enable **Notification access** for Watch Next / Now Playing.
+3. Launch **SwiftTV** and breeze through the fast **1/5 Setup Sidebar** (press **OK** on **Continue** to move right through, or press **Up** to customize any step; choose **Maybe later** anytime):
+   - Tap **Accessibility** (recommended) or **Connect ADB** to trigger Android's official ***"Allow USB debugging?"*** popup right on your TV and configure Screensaver + permissions automatically.
+   - *(Optional)* Enable Location permission once when opening Weather so Google/Android location pinpoints your exact city.
 
 > **Google Play Store**: Official Play Store release is planned. Until then, signed release APKs are published exclusively on this repository's [**Releases**](https://github.com/shadowblazeFX/SwiftTV/releases) page.
 
@@ -152,10 +152,10 @@ Modern TV &amp; streaming remotes omit physical `0–9` buttons. **SwiftTV** inc
 <details>
 <summary><strong>❓ FAQ &amp; Quick Tips</strong></summary>
 
+- **How does Connect ADB work without a PC?** Turn on USB Debugging in Android TV Developer Options once, then tap **Connect ADB** inside SwiftTV Setup. SwiftTV's built-in loopback ADB client sends a real RSA handshake to `127.0.0.1:5555` so Android TV displays its official ***"Allow USB debugging?"*** prompt right on screen—tap **Allow** and SwiftTV configures itself automatically.
 - **How do I inspect hourly/daily Weather or change cities?** Highlight the **Weather** pill on the top-left of Home and press **OK**. Press **D-pad Down** to inspect each hourly slot (with rain %) and 6-day forecast row, or select **City** / **Unit: °C / °F** in the top bar.
 - **How do I open Recent Apps?** Double-press the **Home** button (or open **Control Center → Recent apps**). Press **Up** on any card to clear it immediately.
-- **How do I re-run First-Time Setup?** Open **SwiftTV settings → Setup wizard** anytime.
-- **How do I go back to my TV's stock home screen?** Uninstall SwiftTV from **Settings → Apps → SwiftTV → Uninstall** (or turn off SwiftTV's Accessibility service).
+- **How do I re-run Setup?** Open **Control Center → Setup wizard** (or **SwiftTV settings → Setup wizard**) anytime.
 - **Does SwiftTV show ads or collect telemetry?** Never. SwiftTV is 100% ad-free and tracker-free.
 
 </details>
