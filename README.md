@@ -26,7 +26,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/shadowblazeFX/SwiftTV/releases/latest"><strong>⬇️ Download v1.5 APK</strong></a> &nbsp;•&nbsp;
+  <a href="https://github.com/shadowblazeFX/SwiftTV/releases/latest"><strong>⬇️ Download v1.6 APK</strong></a> &nbsp;•&nbsp;
   <a href="#-see-it-in-action"><strong>See It in Action</strong></a> &nbsp;•&nbsp;
   <a href="#-screenshots"><strong>Screenshots</strong></a> &nbsp;•&nbsp;
   <a href="#-why-swifttv"><strong>Why SwiftTV</strong></a> &nbsp;•&nbsp;
@@ -109,22 +109,22 @@
 ## ✨ Why SwiftTV?
 
 - **⚡ Instant Speed on Any TV** — Featherweight APK with zero ads, zero tracking, and smooth **Swift** animations—even on 1 GB–2 GB streaming sticks.
-- **🎬 4 Home Modes** — Switch effortlessly between **Normal**, **Apple TV** (per-app shelves), **Ultra Fast**, and **Custom** layouts with Day/Night themes and custom dock colours.
-- **🖼️ Live 4K Wallpaper Screensaver** — Pulls fresh 4K landscapes every minute from Reddit &amp; open sources, caches **5 wallpapers offline**, and uses **0 MB RAM** when idle.
-- **📺 Built-In IPTV Dial Pad** — Press any mapped remote key for a compact `0–9` channel pad with favorites—works via LeanKeyboard with **no ADB and no root**.
-- **🌤️ Accurate Local Weather** — Smart TV auto-location + 1-tap phone GPS via QR code, hourly rain chances, 6-day forecast, and **0 MB idle RAM**.
-- **🧹 Real RAM Control** — Double-press **Home** for Recent Apps, set an automatic **Background Apps Limit**, or free memory in one click.
-- **🧭 Guided Setup with Auto-ADB Off** — Set up Accessibility, Dial Pad, LeanKeyboard, Screensaver, and Default Home in seconds—with optional 1-tap ADB setup that **automatically turns ADB back off** when you finish.
-- **🔔 Quiet In-App Updates** — A subtle top-bar bell alerts you when a new version drops—no intrusive pop-ups.
+- **🎬 4 Home Modes & Live Setting Previews** — Switch between **Normal**, **Apple TV** (per-app shelves), **Ultra Fast**, and **Custom** layouts from unified right-side tvOS drawers while watching every change animate live on your home screen.
+- **🖼️ Board-Free 4K Wallpaper Screensaver** — Fresh 4K landscapes every minute from Reddit &amp; open sources, **5 offline wallpapers**, separate clock styles (**Small Corner**, **Off**, **Minimal Float**, **Large Clean**), and **0 MB idle RAM**.
+- **🧹 tvOS Recent Apps with Live RAM Bar** — Double-press **Home** for centered 16:9 app cards with a real-time memory bar, swipe **Up (`▲`)** to close individual apps, or clear RAM in one click.
+- **🌤️ Exact Local Weather** — Live Android TV device location permission (`getCurrentLocation` + Geocoder), tvOS hourly &amp; 7-day forecast, and **0 MB idle RAM**.
+- **📺 Built-In IPTV Dial Pad** — Press any mapped remote key for a compact `0–9` channel pad with favorites—works via Play Store LeanKeyboard with **no ADB and no root**.
+- **🧭 Fullscreen Guided Setup with 1-Tap ADB Automation** — Preview effects live while setting up, or tap **Connect ADB** to auto-configure Default Home, Accessibility, Screensaver, and 0.5× speed—then auto-disable ADB when finished.
+- **🔔 Quiet In-App Updates** — A subtle top-bar bell alerts you when a new GitHub release drops—no intrusive pop-ups.
 
 ---
 
 ## 📥 Install
 
-1. Download **`SwiftTV-v1.5.apk`** from [**Latest Release**](https://github.com/shadowblazeFX/SwiftTV/releases/latest).
+1. Download **`SwiftTV-v1.6.apk`** from [**Latest Release**](https://github.com/shadowblazeFX/SwiftTV/releases/latest).
 2. Install on your Android TV or Google TV using **Downloader**, **Send Files to TV**, USB, or ADB:
    ```bash
-   adb install -r SwiftTV-v1.5.apk
+   adb install -r SwiftTV-v1.6.apk
    ```
 3. Launch **SwiftTV** and complete the quick guided setup—or tap **Maybe later** anytime.
 
