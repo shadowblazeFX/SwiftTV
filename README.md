@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/media/swifttv-hero.png" alt="SwiftTV — Ultra-Fast Android TV & Google TV Launcher" width="100%" />
+<img src="docs/media/swifttv-hero.png" alt="SwiftTV — Fast, Clean, Ad-Free Android TV & Google TV Launcher" width="100%" />
 
 <br /><br />
 
@@ -19,33 +19,33 @@
   </a>
 </p>
 
+<h3>Your TV, Finally Fast, Clean &amp; Ad-Free.</h3>
+
 <p>
-  <a href="#-live-demo"><strong>Live Demo</strong></a> &nbsp;•&nbsp;
-  <a href="#-screenshots"><strong>Screenshots</strong></a> &nbsp;•&nbsp;
-  <a href="#-features"><strong>Features</strong></a> &nbsp;•&nbsp;
-  <a href="#-iptv-dial-pad"><strong>IPTV Dial Pad</strong></a> &nbsp;•&nbsp;
-  <a href="#-installation"><strong>Install</strong></a> &nbsp;•&nbsp;
-  <a href="#-credits"><strong>Credits</strong></a>
+  <strong>SwiftTV</strong> turns sluggish Android TV &amp; Google TV boxes into a cinema-grade home screen—built with zero bloat, smooth <strong>Swift</strong> motion, rotating <strong>4K wallpapers</strong>, accurate local weather, and an ADB-free <strong>IPTV dial pad</strong>.
 </p>
 
 <p>
-  <strong>SwiftTV</strong> is a fast, clean, ad-free launcher for Android TV &amp; Google TV.<br />
-  Built for instant navigation, ultra-low memory usage, live cinema posters, Aerial flyover screensavers, accurate local weather, and an ADB-free IPTV dial pad.
+  <a href="https://github.com/shadowblazeFX/SwiftTV/releases/latest"><strong>⬇️ Download v1.5 APK</strong></a> &nbsp;•&nbsp;
+  <a href="#-see-it-in-action"><strong>See It in Action</strong></a> &nbsp;•&nbsp;
+  <a href="#-screenshots"><strong>Screenshots</strong></a> &nbsp;•&nbsp;
+  <a href="#-why-swifttv"><strong>Why SwiftTV</strong></a> &nbsp;•&nbsp;
+  <a href="#-install"><strong>Install</strong></a>
 </p>
 
 </div>
 
 ---
 
-## 🎬 Live Demo
+## 🎬 See It in Action
 
 <div align="center">
-  <img src="docs/media/swifttv-demo.gif" alt="SwiftTV v1.0 16:9 TV Demo — Home Screen, Apple TV Mode, Recent Apps, Control Center, and IPTV Dial Pad" width="94%" />
+  <img src="docs/media/swifttv-demo.gif" alt="SwiftTV v1.5 16:9 TV Demo — Swift Effects, Apple TV Mode, 4K Wallpaper Screensaver, Recent Apps, Control Center, and IPTV Dial Pad" width="95%" />
   <br />
   <sub>
-    <em>16:9 TV Walkthrough: Home Posters &amp; 6-App Dock → Apple TV Mode (Per-App Channels) → Recent Apps → Control Center → IPTV Dial Pad</em>
+    <em>Swift Effects &amp; Cinema Posters → Apple TV Mode (Per-App Shelves) → 4K Wallpaper Screensaver → Recent Apps → Control Center → IPTV Dial Pad</em>
     <br />
-    📹 <a href="docs/media/swifttv-demo.mp4">Watch full 720p MP4 video</a>
+    📹 <a href="docs/media/swifttv-demo.mp4">Watch full 720p MP4 demo</a>
   </sub>
 </div>
 
@@ -58,147 +58,103 @@
     <td width="50%" align="center">
       <img src="docs/media/demo-home.png" alt="SwiftTV Home Screen" width="100%" />
       <br />
-      <strong>Home Screen · Cinema Posters &amp; 6-App Dock</strong>
+      <strong>Cinema Home Screen · Swift Effects</strong>
       <br />
-      <sub>Continue, Trending, and New releases with smooth focus transitions, live RAM &amp; Storage meters, and a balanced full-width dock.</sub>
+      <sub>Clean posters, ambient colour glow, live RAM &amp; Storage meters, and a full 6-app dock.</sub>
     </td>
     <td width="50%" align="center">
       <img src="docs/media/demo-appletv.png" alt="SwiftTV Apple TV Mode" width="100%" />
       <br />
-      <strong>Apple TV Mode · Per-App Channels</strong>
+      <strong>Apple TV Mode · Per-App Shelves</strong>
       <br />
-      <sub>Highlight any app in the dock to preview its own featured shelf instantly, with Day/Night themes and custom dock accents.</sub>
+      <sub>Glide across your dock to preview each app's own shows and channels instantly.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/media/demo-screensaver.png" alt="SwiftTV 4K Wallpaper Screensaver" width="100%" />
+      <br />
+      <strong>4K Wallpaper Screensaver · 0 MB Idle RAM</strong>
+      <br />
+      <sub>Fresh 4K photography every minute from Reddit &amp; open feeds, with 5 saved for offline mode.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/media/demo-weather.png" alt="SwiftTV Local Weather" width="100%" />
+      <br />
+      <strong>Local Weather · Pinpoint Accuracy</strong>
+      <br />
+      <sub>Hourly &amp; 6-day forecast with smart TV auto-location, phone-GPS QR helper, and 0 MB idle RAM.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <img src="docs/media/demo-control-center.png" alt="SwiftTV Control Center" width="100%" />
       <br />
-      <strong>Control Center · Quick Actions &amp; Settings</strong>
+      <strong>Control Center · Everything in One Tap</strong>
       <br />
-      <sub>One-tap access to Setup, SwiftTV settings, Clear RAM, Recent apps, Background app limit, Home modes, and Effects.</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="docs/media/demo-setup.png" alt="SwiftTV Guided Setup" width="100%" />
-      <br />
-      <strong>Guided Setup · Live Preview &amp; One-Tap ADB</strong>
-      <br />
-      <sub>Configure Accessibility, ADB auto-setup, Aerial screensaver, appearance, remote shortcuts, and default home while previewing changes live.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="docs/media/demo-weather.png" alt="SwiftTV Weather" width="100%" />
-      <br />
-      <strong>Local Weather · High-Accuracy Location</strong>
-      <br />
-      <sub>Pinpoints your location within 1 km (or pick any city manually) with hourly rain chances, 6-day forecast bars, and 0 MB idle RAM.</sub>
+      <sub>Clear RAM, switch Home modes, limit background apps, or launch Recent Apps anytime.</sub>
     </td>
     <td width="50%" align="center">
       <img src="docs/media/demo-dialpad.png" alt="SwiftTV IPTV Dial Pad" width="100%" />
       <br />
-      <strong>IPTV Dial Pad · No ADB Required</strong>
+      <strong>IPTV Dial Pad · No ADB Needed</strong>
       <br />
-      <sub>Compact floating keypad with favorites and one-tap channel dialing inside TiviMate, OTT Navigator, IPTV Smarters, and more.</sub>
+      <sub>Summon a compact floating keypad with favorites inside TiviMate, OTT Navigator, Smarters &amp; more.</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-## ✨ Features
+## ✨ Why SwiftTV?
 
-| Feature | Highlights |
-| :--- | :--- |
-| **⚡ Built for Speed** | Lightweight APK with zero third-party bloat—responsive even on 1 GB–2 GB streaming sticks and older TVs. |
-| **🎬 4 Home Modes** | Switch anytime between **Normal**, **Apple TV** (per-app shelves), **Ultra Fast**, and **Custom** layouts with customizable focus effects and dock colours. |
-| **🌍 Aerial Screensaver** | Streams official [AerialViews](https://github.com/theothernt/AerialViews) Apple TV flyovers (or links directly to the AerialViews app) and uses **0 MB RAM** when idle. |
-| **🌤️ Accurate Weather** | Auto-detects your location within **≤ 1 km** with hourly &amp; 6-day forecasts, automatic °C/°F, manual city picker, and **0 MB idle RAM**. |
-| **🧭 Fast Guided Setup** | Remembers your exact step when jumping to TV settings, supports explicit user-confirmed ADB auto-setup, and recommends turning ADB back off when done. |
-| **🎛️ Smart Control Center** | Quick access to **Clear RAM**, **Recent Apps** (double-tap Home), **Background Apps Limit**, **Home Mode**, **Effects**, and **Screensaver Preview**. |
-| **📺 IPTV Dial Pad** | Compact floating `0–9` keypad with favorite channels—works inside IPTV players via LeanKeyboard with **no ADB and no root**. |
-| **🔔 Quiet Update Indicator** | Subtle top-bar notification icon alerts you when a new version is available—no intrusive pop-ups, with built-in **What's New** &amp; one-click updates. |
+- **⚡ Instant Speed on Any TV** — Featherweight APK with zero ads, zero tracking, and smooth **Swift** animations—even on 1 GB–2 GB streaming sticks.
+- **🎬 4 Home Modes** — Switch effortlessly between **Normal**, **Apple TV** (per-app shelves), **Ultra Fast**, and **Custom** layouts with Day/Night themes and custom dock colours.
+- **🖼️ Live 4K Wallpaper Screensaver** — Pulls fresh 4K landscapes every minute from Reddit &amp; open sources, caches **5 wallpapers offline**, and uses **0 MB RAM** when idle.
+- **📺 Built-In IPTV Dial Pad** — Press any mapped remote key for a compact `0–9` channel pad with favorites—works via LeanKeyboard with **no ADB and no root**.
+- **🌤️ Accurate Local Weather** — Smart TV auto-location + 1-tap phone GPS via QR code, hourly rain chances, 6-day forecast, and **0 MB idle RAM**.
+- **🧹 Real RAM Control** — Double-press **Home** for Recent Apps, set an automatic **Background Apps Limit**, or free memory in one click.
+- **🧭 Guided Setup with Auto-ADB Off** — Set up Accessibility, Dial Pad, LeanKeyboard, Screensaver, and Default Home in seconds—with optional 1-tap ADB setup that **automatically turns ADB back off** when you finish.
+- **🔔 Quiet In-App Updates** — A subtle top-bar bell alerts you when a new version drops—no intrusive pop-ups.
 
 ---
 
-## 🔢 IPTV Dial Pad
+## 📥 Install
 
-Modern TV remotes rarely include number keys. Press your mapped remote button inside any IPTV app to summon SwiftTV's compact floating dial pad:
-
-```text
-  1   2   3
-  4  [5]  6
-  7   8   9
-  ★   0   ↵
-```
-
-- Starts centered on **`5`** for fast D-pad reach to every digit.
-- Press **`★`** to save or cycle favorite channels.
-- Press **`↵`** (or pause briefly) to dismiss the pad and dial the channel cleanly into your player.
-
-**Quick Setup (No ADB, No Root):**
-1. Open **Control Center → Remote &amp; IPTV pad → IPTV key input (LeanKeyboard)**.
-2. Install **LeanKeyboard** (Play Store or direct GitHub APK) and set it as your default keyboard.
-3. Map any spare remote button as your **Toggle key** to summon the pad anytime inside TiviMate, OTT Navigator, IPTV Smarters, Televizo, or Sparkle TV.
-
----
-
-## 📥 Installation
-
-1. Download **`SwiftTV-v1.0.apk`** from the [**Latest Release**](https://github.com/shadowblazeFX/SwiftTV/releases/latest).
-2. Install on your Android TV or Google TV using **Downloader**, **Send Files to TV**, a USB drive, or ADB:
+1. Download **`SwiftTV-v1.5.apk`** from [**Latest Release**](https://github.com/shadowblazeFX/SwiftTV/releases/latest).
+2. Install on your Android TV or Google TV using **Downloader**, **Send Files to TV**, USB, or ADB:
    ```bash
-   adb install -r SwiftTV-v1.0.apk
+   adb install -r SwiftTV-v1.5.apk
    ```
-3. Open **SwiftTV** and follow the quick **Setup** steps—press **Continue** to move forward, customize anything along the way, or choose **Maybe later** anytime.
+3. Launch **SwiftTV** and complete the quick guided setup—or tap **Maybe later** anytime.
 
-> **Google Play Store:** Official Play Store distribution is planned. Signed release APKs are published exclusively on this repository's [**Releases**](https://github.com/shadowblazeFX/SwiftTV/releases) page.
-
----
-
-<details>
-<summary><strong>❓ FAQ</strong></summary>
-
-- **How does Connect ADB work without a PC?** Enable USB Debugging once in Android TV Developer Options, then tap **Connect ADB** in SwiftTV Setup. Confirm the prompt and Android's official ***"Allow USB debugging?"*** dialog on your TV to configure Default Home, Accessibility, and Screensaver automatically—then tap **Turn off ADB** to secure your TV.
-- **How do I restore my stock TV launcher later?** Open **Setup → Default Home → Stock launcher** anytime to re-enable it in one tap.
-- **How do I open Recent Apps?** Double-press **Home** on your remote, or select **Recent apps** from Control Center. Press **Up** on any card to clear it.
-- **Does SwiftTV have ads or tracking?** No. SwiftTV is 100% ad-free and collects no telemetry.
-
-</details>
+> Official signed APKs are published exclusively on this repository's [**Releases**](https://github.com/shadowblazeFX/SwiftTV/releases) page.
 
 ---
 
 ## 🤝 Credits
 
-**SwiftTV** is created and maintained by [**shadowblazeFX**](https://github.com/shadowblazeFX) — Copyright © 2026 shadowblazeFX. **All Rights Reserved.**
+Created and maintained by [**shadowblazeFX**](https://github.com/shadowblazeFX) · Copyright © 2026 shadowblazeFX. **All Rights Reserved.**
 
-SwiftTV acknowledges open-source projects, public data sources, and inspiration from the Android TV community (full notices available inside the app under **SwiftTV settings → About**):
-
-- **Community &amp; Open Source**:
-  [AerialViews](https://github.com/theothernt/AerialViews) ·
-  [CleanYourTV](https://github.com/Gathin23/cleanyourtv) ·
-  [Free My TV](https://github.com/simbasjungles/free-my-tv) ·
-  [GlassLauncher](https://github.com/tlfares/GlassLauncher) ·
-  [Home Deck](https://github.com/glidiandev/home-deck) ·
-  [LeanKeyboard](https://github.com/yuliskov/LeanKeyboard) ·
-  [Luma](https://github.com/0xProbabillity/luma-tv) ·
-  [Matinee](https://github.com/Jarvis322/matinee) ·
-  [Plume Launcher](https://github.com/aradhyas8/Plume_Launcher) ·
-  [Project Nayuki](https://www.nayuki.io/page/qr-code-generator-library) ·
-  [Talkies](https://github.com/rajupp/talkies) ·
-  [tvOS Launcher](https://github.com/techgenius1/tvOS-Launcher)
-- **Data &amp; Fonts**:
-  [TMDB](https://www.themoviedb.org) *(uses TMDB APIs, not endorsed or certified by TMDB)* ·
-  [StreamRadar India](https://streamradar.bricksgenius.com) ·
-  [Open-Meteo](https://open-meteo.com/) &amp; [MET Norway](https://api.met.no) *(CC BY 4.0)* ·
-  [NOAA Aviation Weather](https://aviationweather.gov) ·
-  [ESPN](https://www.espn.com) ·
-  [Cloudflare](https://speed.cloudflare.com) ·
-  [Bing Picture of the Day](https://www.bing.com) ·
-  [Outfit Font](https://fonts.google.com/specimen/Outfit) *(SIL OFL 1.1)*
-
----
+Thanks to the Android TV community &amp; open sources:
+[CleanYourTV](https://github.com/Gathin23/cleanyourtv) ·
+[Free My TV](https://github.com/simbasjungles/free-my-tv) ·
+[GlassLauncher](https://github.com/tlfares/GlassLauncher) ·
+[Home Deck](https://github.com/glidiandev/home-deck) ·
+[LeanKeyboard](https://github.com/yuliskov/LeanKeyboard) ·
+[Luma](https://github.com/0xProbabillity/luma-tv) ·
+[Matinee](https://github.com/Jarvis322/matinee) ·
+[Plume Launcher](https://github.com/aradhyas8/Plume_Launcher) ·
+[Project Nayuki](https://www.nayuki.io/page/qr-code-generator-library) ·
+[Talkies](https://github.com/rajupp/talkies) ·
+[tvOS Launcher](https://github.com/techgenius1/tvOS-Launcher) ·
+[TMDB](https://www.themoviedb.org) ·
+[Open-Meteo](https://open-meteo.com/) ·
+[MET Norway](https://api.met.no) ·
+[Wikimedia Commons](https://commons.wikimedia.org) ·
+[Outfit Font](https://fonts.google.com/specimen/Outfit)
 
 <div align="center">
-  <sub>If SwiftTV makes your TV faster and cleaner, leave a ⭐ on GitHub!</sub>
+  <br />
+  <sub>Enjoying a faster, cleaner TV? Leave a ⭐ on GitHub!</sub>
 </div>
