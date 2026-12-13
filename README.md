@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/media/swifttv-hero.png" alt="SwiftTV v1.9 — Fast, Clean, Ad-Free Android TV & Google TV Launcher" width="100%" />
+<img src="docs/media/swifttv-hero.png" alt="SwiftTV v1.9.8 — Fast, Clean, Ad-Free Android TV & Google TV Launcher" width="100%" />
 
 <br /><br />
 
@@ -22,13 +22,13 @@
 <h2>Your TV, Finally Fast, Clean &amp; Ad-Free.</h2>
 
 <p>
-  <strong>SwiftTV 1.9</strong> transforms Android TV &amp; Google TV devices into a cinema-grade home screen—engineered with zero third-party bloat, a borderless <strong>Floating Quick Dock</strong> (including sideloaded mobile apps), a 45° <strong>5-Action Menu &amp; Quick Tools</strong> bar, ultra-smooth <strong>Precision Air Mouse Mode</strong>, global <strong>4-Digit App Lock</strong> &amp; <strong>Child-Safe Hide Control Center</strong>, accelerating cyclic D-Pad navigation, rotating <strong>4K wallpapers</strong>, pinpoint local weather, and an ADB-free <strong>IPTV dial pad</strong>.
+  <strong>SwiftTV 1.9.8</strong> transforms Android TV &amp; Google TV devices into a cinema-grade home screen—engineered with zero third-party bloat, a glare-free <strong>Atmospheric Daylight Light Mode</strong>, dynamic hold acceleration for <strong>Precision Air Mouse</strong> and <strong>D-Pad navigation</strong>, a borderless <strong>Floating Quick Dock</strong> (including sideloaded mobile apps), a 45° <strong>5-Action Menu &amp; Quick Tools</strong> bar, global <strong>4-Digit App Lock</strong> &amp; <strong>Child-Safe Hide Control Center</strong>, rotating <strong>4K wallpapers</strong>, pinpoint local weather, and an ADB-free <strong>IPTV dial pad</strong>.
 </p>
 
 <p>
-  <a href="https://github.com/shadowblazeFX/SwiftTV/releases/latest"><strong>⬇️ Download v1.9 APK</strong></a> &nbsp;•&nbsp;
-  <a href="#-see-it-in-action"><strong>Demo</strong></a> &nbsp;•&nbsp;
-  <a href="#-new-in-v19"><strong>New in v1.9</strong></a> &nbsp;•&nbsp;
+  <a href="https://github.com/shadowblazeFX/SwiftTV/releases/latest"><strong>⬇️ Download v1.9.8 APK</strong></a> &nbsp;•&nbsp;
+  <a href="#-see-it-in-action"><strong>Live Demo</strong></a> &nbsp;•&nbsp;
+  <a href="#-new-in-v198"><strong>New in v1.9.8</strong></a> &nbsp;•&nbsp;
   <a href="#-screenshots"><strong>Screenshots</strong></a> &nbsp;•&nbsp;
   <a href="#-why-swifttv"><strong>Highlights</strong></a> &nbsp;•&nbsp;
   <a href="#-install"><strong>Install</strong></a>
@@ -41,46 +41,62 @@
 ## 🎬 See It in Action
 
 <div align="center">
-  <img src="docs/media/swifttv-demo.gif" alt="SwiftTV v1.9 16:9 TV Demo — Home, Floating Quick Dock, 5-Action Menu & Quick Tools, Air Mouse Mode, Global App Lock PIN Guard, Apple TV Mode, Recent Apps, Control Center, 4K Screensaver, and IPTV Dial Pad" width="96%" />
+  <img src="docs/media/swifttv-demo.gif" alt="SwiftTV v1.9.8 Live Screen Capture — Dark & Atmospheric Light Mode, Floating Quick Dock, 5-Action Menu, Quick Tools Bar, Air Mouse, App Lock PIN Guard, Apple TV Mode, Recent Apps, Control Center, 4K Screensaver, Guided Setup & IPTV Dial Pad" width="96%" />
   <br />
   <sub>
-    <em>Cinema Home → Floating Quick Dock → 5-Action Menu &amp; Quick Tools → Precision Air Mouse → App Lock PIN Guard → Apple TV Mode → Recent Apps → Control Center → 4K Screensaver → IPTV Dial Pad</em>
+    <em>100% live capture from SwiftTV v1.9.8: Dark Home → Atmospheric Daylight Light Mode → Floating Quick Dock → 5-Action Menu &amp; Quick Tools → Air Mouse → App Lock PIN Guard → Apple TV Mode → Recent Apps → Control Center → 4K Screensaver → All-in-One Setup → IPTV Dial Pad</em>
     <br />
-    📹 <a href="docs/media/swifttv-demo.mp4">Watch full 720p MP4 demo video</a>
+    📹 <a href="docs/media/swifttv-demo.mp4">Watch full 720p MP4 screen capture</a>
   </sub>
 </div>
 
 ---
 
-## ✨ New in v1.9
+## ✨ New in v1.9.8
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/media/demo-quick-dock.png" alt="SwiftTV v1.9 Floating Quick Dock" width="100%" />
+      <img src="docs/media/demo-home-light.png" alt="SwiftTV v1.9.8 Atmospheric Daylight Light Mode" width="100%" />
       <br />
-      <strong>Floating Quick Dock · All TV &amp; Sideloaded Apps</strong>
+      <strong>Atmospheric Daylight Light Mode</strong>
       <br />
-      <sub>Borderless obsidian-glass horizontal or vertical dock (0 MB idle RAM) with fast cyclic hold-scrolling, long-press reorder, Force Stop, Lock, Hide, and Uninstall.</sub>
+      <sub>Glare-free slate-mist daylight backdrop with a soft horizon bloom, subtle grounding vignette, frosted glass surfaces, and crisp dark typography for bright living rooms.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="docs/media/demo-5action-menu.png" alt="SwiftTV v1.9 5-Action Menu and Quick Tools Vertical Bar" width="100%" />
+      <img src="docs/media/demo-mouse-mode.png" alt="SwiftTV v1.9.8 Precision Air Mouse Mode" width="100%" />
       <br />
-      <strong>5-Action Menu &amp; Quick Tools Vertical Bar</strong>
+      <strong>Precision Air Mouse · Dynamic Hold Glide &amp; Clean Scroll</strong>
       <br />
-      <sub>45° smoked-glass D-Pad diamond menu on the left plus a vertical Quick Tools bar (▲ Up) for 1-click Screenshot, Screen Record, Dial Pad, Screensaver, Display Settings, and Night Mode.</sub>
+      <sub>Clean translucent ring pointer (or classic PC arrow), 1–100 sliders for Speed, Size &amp; Scroll Distance, progressive hold acceleration, and silky double-tap scrolling.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/media/demo-mouse-mode.png" alt="SwiftTV v1.9 Precision Air Mouse Mode" width="100%" />
+      <img src="docs/media/demo-quick-dock.png" alt="SwiftTV v1.9.8 Floating Quick Dock" width="100%" />
       <br />
-      <strong>Precision Air Mouse Mode · Ultra-Smooth Scroll</strong>
+      <strong>Floating Quick Dock · All TV &amp; Sideloaded Apps</strong>
       <br />
-      <sub>Clean translucent ring pointer (or PC arrow), 1–100 sliders for Speed, Size &amp; Scroll Distance, hold-OK drag, and velvety-smooth 3-stage eased 4-way double-tap scrolling.</sub>
+      <sub>Borderless obsidian-glass horizontal or vertical dock (0 MB idle RAM) with progressive cyclic D-Pad hold acceleration, long-press reorder, Force Stop, Lock, Hide, and Uninstall.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="docs/media/demo-app-privacy.png" alt="SwiftTV v1.9 Global App Lock PIN Guard & Child-Safe Control Center" width="100%" />
+      <img src="docs/media/demo-5action-menu.png" alt="SwiftTV v1.9.8 45-Degree Smoked-Glass 5-Action Menu" width="100%" />
+      <br />
+      <strong>45° 5-Action Menu</strong>
+      <br />
+      <sub>Compact smoked-glass D-Pad diamond menu on the left (or right/center) with customizable actions or favorite apps on every direction.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/media/demo-quick-tools.png" alt="SwiftTV v1.9.8 Quick Tools Vertical Bar" width="100%" />
+      <br />
+      <strong>Quick Tools Vertical Bar</strong>
+      <br />
+      <sub>Press <strong>▲ Up</strong> from the 5-Action Menu for instant Screenshot, Screen Record, Number Pad, Screensaver, Display &amp; Picture, Recent Apps, Night Mode, Sound Output, and Wi-Fi.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/media/demo-app-privacy.png" alt="SwiftTV v1.9.8 Global 4-Digit App Lock PIN Guard" width="100%" />
       <br />
       <strong>Global App Lock &amp; Child-Safe Control Center</strong>
       <br />
@@ -96,11 +112,11 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/media/demo-home.png" alt="SwiftTV Home Screen — Swift Effects" width="100%" />
+      <img src="docs/media/demo-home.png" alt="SwiftTV Cinema Home Screen — Dark Mode" width="100%" />
       <br />
-      <strong>Cinema Home Screen · Swift Motion</strong>
+      <strong>Cinema Home Screen · Dark Mode &amp; Swift Motion</strong>
       <br />
-      <sub>Fluid Swift poster &amp; dock glides, ambient colour glow, live RAM/Storage meters, Sideloaded category tab, and a full 6-app glass dock.</sub>
+      <sub>Fluid Swift poster &amp; dock glides, dynamic ambient colour glow, live RAM/Storage meters, Sideloaded category tab, and a full 6-app glass dock.</sub>
     </td>
     <td width="50%" align="center">
       <img src="docs/media/demo-appletv.png" alt="SwiftTV Apple TV Mode" width="100%" />
@@ -123,7 +139,7 @@
       <br />
       <strong>Control Center · Instant TV Controls</strong>
       <br />
-      <sub>Clear RAM, set background app limits, switch Home modes, or launch Screensaver without leaving Home.</sub>
+      <sub>Clear RAM, set background app limits, switch Home modes, toggle Light/Dark Appearance, or launch Screensaver without leaving Home.</sub>
     </td>
   </tr>
   <tr>
@@ -135,20 +151,20 @@
       <sub>Curated 4K landscapes every minute from Reddit &amp; open feeds, 5 offline wallpapers, and clean clock styles.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="docs/media/demo-weather.png" alt="SwiftTV Local Weather" width="100%" />
+      <img src="docs/media/demo-weather.png" alt="SwiftTV Local Weather Forecast" width="100%" />
       <br />
       <strong>Local Weather · Device-Permission Accuracy</strong>
       <br />
-      <sub>Pinpoint local area names using native Android TV location permission, hourly &amp; 7-day forecast, and 0 MB idle RAM.</sub>
+      <sub>Pinpoint local area names using native Android TV location permission, hourly &amp; 7-day forecast, UV, humidity, and 0 MB idle RAM.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/media/demo-setup.png" alt="SwiftTV Smoked Glass & Emerald Setup" width="100%" />
+      <img src="docs/media/demo-setup.png" alt="SwiftTV Guided Setup — Step 4 All-in-One Remote Mapping" width="100%" />
       <br />
-      <strong>Guided Setup · Preset 1, Preset 2 &amp; Custom</strong>
+      <strong>Guided Setup · Focused All-in-One Remote Mapping</strong>
       <br />
-      <sub>Smoked glass &amp; emerald setup configures Default Home, Accessibility, Screensaver, and optional Remote Button presets in seconds.</sub>
+      <sub>Smoked glass &amp; emerald setup configures Default Home, Accessibility, 4K Screensaver, and optional All-in-One Remote Button presets (Preset 1, Preset 2, or Custom) in seconds.</sub>
     </td>
     <td width="50%" align="center">
       <img src="docs/media/demo-dialpad.png" alt="SwiftTV IPTV Dial Pad" width="100%" />
@@ -167,11 +183,12 @@
 | Feature | What You Get |
 | :--- | :--- |
 | **⚡ Featherweight & 0 MB Idle RAM** | Pure Android framework with **zero external libraries**, RGB_565 opaque tiles & backdrops, aggressive background memory trimming, and **0 MB idle RAM** for Quick Dock, 5-Action Menu, Quick Tools, Mouse Mode, Weather, Recents & Screensaver. |
+| **☀️ Dark & Atmospheric Daylight Modes** | Deep obsidian Dark Mode for cinema nights plus a glare-free **Atmospheric Daylight Light Mode** with slate-mist horizon bloom and frosted-glass readability for sunlit rooms. |
+| **🖱️ Precision Air Mouse Mode** | Clean translucent ring pointer (or classic PC arrow), **1–100 sliders** for Speed, Size & Scroll Distance, smooth **dynamic hold acceleration** for both pointer glide & scrolling, hold-OK drag, and clean 4-way double-tap scrolling. |
 | **🚀 Floating Quick Dock** | Borderless obsidian-glass horizontal or vertical dock showing **all installed TV & sideloaded mobile apps** with fast cyclic hold-scrolling and long-press **Reorder, Force Stop, App Info, Lock, Hide & Delete**. |
-| **💎 5-Action Menu & Quick Tools** | Compact 45° smoked-glass D-Pad diamond menu with custom actions or apps on every direction, plus a vertical **Quick Tools** bar (`▲ Up`) for 1-click **Screenshot, Screen Record, Number Pad, Screensaver, Display & Picture, Recent Apps, Night Mode & Wi-Fi**. |
-| **🖱️ Precision Air Mouse Mode** | Clean translucent ring pointer (or classic PC arrow), **1–100 sliders** for Speed, Size & Scroll Distance, hold-OK drag, and ultra-smooth eased 4-way double-tap scrolling across apps and SwiftTV Home. |
+| **💎 5-Action Menu & Quick Tools** | Compact 45° smoked-glass D-Pad diamond menu with custom actions or apps on every direction, plus a vertical **Quick Tools** bar (`▲ Up`) for 1-click **Screenshot, Screen Record, Number Pad, Screensaver, Display & Picture, Recent Apps, Night Mode, Sound Output & Wi-Fi**. |
 | **🔒 App Lock & Child-Safe Control Center** | Unified **App Hide & Lock** with global 4-digit PIN enforcement (even from Google Play Store & TV Settings), plus **Hide Control Center** revealed anytime via **2× D-Pad Right (`▶`)** on the Settings icon. |
-| **🏎️ Fast Accelerating Cyclic D-Pad** | Hold any D-Pad arrow to accelerate smoothly through Home shelves, Apps Grid, Settings, Control Center, Quick Dock, Quick Tools, and Recent Apps with seamless wrap-around. |
+| **🏎️ Dynamic Accelerating Cyclic D-Pad** | Exact single-step presses with smooth progressive acceleration when holding any D-Pad arrow across Home shelves, Apps Grid, Settings, Control Center, Quick Dock, Quick Tools, and Recent Apps. |
 | **🎬 4 Home Modes & Swift Motion** | Switch live between **Normal**, **Apple TV** (per-app smart shelves), **Ultra Fast**, and **Custom** layouts—paired with fluid **Swift** motion and a dedicated **Sideloaded** apps tab. |
 | **🖼️ 4K Wallpaper Screensaver & Weather** | Fresh 4K landscapes every minute from Reddit & open feeds with 5 offline cached wallpapers, plus native-permission local weather with hourly & 7-day forecasts. |
 | **📺 Built-In IPTV Dial Pad** | Map any remote key to pop up an auto-hiding `0–9` channel keypad with favorites via Play Store LeanKeyboard—zero ADB or root required. |
@@ -180,10 +197,10 @@
 
 ## 📥 Install
 
-1. Download **`SwiftTV-v1.9.apk`** from [**Latest Release**](https://github.com/shadowblazeFX/SwiftTV/releases/latest).
+1. Download **`SwiftTV-v1.9.8.apk`** from [**Latest Release**](https://github.com/shadowblazeFX/SwiftTV/releases/latest).
 2. Install on your Android TV or Google TV using **Downloader**, **Send Files to TV**, USB drive, or ADB:
    ```bash
-   adb install -r SwiftTV-v1.9.apk
+   adb install -r SwiftTV-v1.9.8.apk
    ```
 3. Launch **SwiftTV** and finish the quick guided setup—or choose **Maybe later** anytime.
 
