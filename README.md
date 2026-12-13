@@ -41,14 +41,27 @@
 ## 🎬 See It in Action
 
 <div align="center">
-  <img src="docs/media/swifttv-demo.gif" alt="SwiftTV v1.9.10 Live Screen Capture — Dark & Atmospheric Light Mode, Floating Quick Dock, 5-Action Menu, Quick Tools Bar, Air Mouse, App Lock PIN Guard, Apple TV Mode, Recent Apps, Control Center, 4K Screensaver, Guided Setup & IPTV Dial Pad" width="96%" />
+  <img src="docs/media/swifttv-demo.gif" alt="SwiftTV v1.9.10 Real Android TV Demo — Home, Apple TV Mode, Settings & Control Center, 5-Action Menu, Floating Quick Dock, Global App Lock, Quick Tools, Recent Apps, All Apps, 4K Screensaver & Air Mouse" width="96%" />
   <br />
   <sub>
-    <em>100% live capture from SwiftTV v1.9.10: Dark Home → Atmospheric Daylight Light Mode → Floating Quick Dock → 5-Action Menu &amp; Quick Tools → Air Mouse → App Lock PIN Guard → Apple TV Mode → Recent Apps → Control Center → 4K Screensaver → All-in-One Setup → IPTV Dial Pad</em>
+    <em>100% real Android TV recording — combined highlight reel of SwiftTV v1.9.10</em>
     <br />
-    📹 <a href="docs/media/swifttv-demo.mp4">Watch full 720p MP4 screen capture</a>
+    🎬 <a href="docs/media/swifttv-demo.mp4"><strong>Watch Combined Full Demo Video (720p MP4)</strong></a>
   </sub>
 </div>
+
+<br />
+
+### 🎞️ Feature Clips (Real Android TV Captures)
+
+| Feature Clip | Highlights Shown | Video |
+| :--- | :--- | :---: |
+| **Home &amp; Apple TV Mode** | 4K wallpaper backdrop, smooth category tabs (`Continue`, `Trending`, `New in India`), Apple TV shelves &amp; glass dock | [▶ Watch Clip](docs/media/clips/clip-01-home-channels.mp4) |
+| **Settings &amp; Control Center** | SwiftTV Settings drawer, Clear RAM, Background App Limit, Recent Apps, Screensaver, Home Mode &amp; Appearance | [▶ Watch Clip](docs/media/clips/clip-02-settings-control-center.mp4) |
+| **5-Action Menu &amp; Quick Dock** | 45° smoked-glass diamond menu opening the borderless Floating Quick Dock over live TV | [▶ Watch Clip](docs/media/clips/clip-03-5menu-quick-dock.mp4) |
+| **Global App Lock PIN Guard** | Instant 4-digit PIN lock overlay intercepting locked apps | [▶ Watch Clip](docs/media/clips/clip-04-app-lock.mp4) |
+| **Quick Tools &amp; Recent Apps** | Vertical Quick Tools bar (`Screenshot`, `Screen Record`, `Number Pad`, `Screensaver`, `Display`, `Night Mode`) &amp; Recent Apps with live RAM bar | [▶ Watch Clip](docs/media/clips/clip-05-quick-tools-recent.mp4) |
+| **All Apps, 4K Screensaver &amp; Air Mouse** | Categorized All Apps drawer (`Sideloaded` tab), 4K ambient screensavers with clock/weather, and MATVT Precision Air Mouse | [▶ Watch Clip](docs/media/clips/clip-06-all-apps-mouse-saver.mp4) |
 
 ---
 
@@ -57,50 +70,50 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/media/demo-home-light.png" alt="SwiftTV v1.9.10 Atmospheric Daylight Light Mode" width="100%" />
+      <img src="docs/media/ss-mouse-mode.png" alt="SwiftTV v1.9.10 MATVT Precision Air Mouse Mode" width="100%" />
       <br />
-      <strong>Atmospheric Daylight Light Mode</strong>
+      <strong>MATVT-Powered Precision Air Mouse</strong>
       <br />
-      <sub>Glare-free slate-mist daylight backdrop with a soft horizon bloom, subtle grounding vignette, frosted glass surfaces, and crisp dark typography for bright living rooms.</sub>
+      <sub>Clean translucent ring pointer (or classic PC arrow), 1–100 sliders for Speed, Size &amp; Scroll Distance, ultra-smooth zero-ripple flick scrolling, progressive hold acceleration, and instant Edge Auto-Scroll.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="docs/media/demo-mouse-mode.png" alt="SwiftTV v1.9.10 Precision Air Mouse Mode" width="100%" />
-      <br />
-      <strong>Precision Air Mouse · Dynamic Hold Glide &amp; Clean Scroll</strong>
-      <br />
-      <sub>Clean translucent ring pointer (or classic PC arrow), 1–100 sliders for Speed, Size &amp; Scroll Distance, progressive hold acceleration, and silky double-tap scrolling.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="docs/media/demo-quick-dock.png" alt="SwiftTV v1.9.10 Floating Quick Dock" width="100%" />
+      <img src="docs/media/ss-quick-dock.png" alt="SwiftTV v1.9.10 Floating Quick Dock" width="100%" />
       <br />
       <strong>Floating Quick Dock · All TV &amp; Sideloaded Apps</strong>
       <br />
-      <sub>Borderless obsidian-glass horizontal or vertical dock (0 MB idle RAM) with progressive cyclic D-Pad hold acceleration, long-press reorder, Force Stop, Lock, Hide, and Uninstall.</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="docs/media/demo-5action-menu.png" alt="SwiftTV v1.9.10 45-Degree Smoked-Glass 5-Action Menu" width="100%" />
-      <br />
-      <strong>45° 5-Action Menu</strong>
-      <br />
-      <sub>Compact smoked-glass D-Pad diamond menu on the left (or right/center) with customizable actions or favorite apps on every direction.</sub>
+      <sub>Borderless obsidian-glass horizontal or vertical dock (0 MB idle RAM) showing every installed TV &amp; sideloaded mobile app with fast cyclic hold-scrolling, reorder, Force Stop, Lock, Hide, and Uninstall.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/media/demo-quick-tools.png" alt="SwiftTV v1.9.10 Quick Tools Vertical Bar" width="100%" />
+      <img src="docs/media/ss-5action-menu.png" alt="SwiftTV v1.9.10 45-Degree Smoked-Glass 5-Action Menu" width="100%" />
+      <br />
+      <strong>45° Smoked-Glass 5-Action Menu</strong>
+      <br />
+      <sub>Compact D-Pad diamond menu floating cleanly over any app with customizable actions or favorite apps on every direction.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/media/ss-quick-tools.png" alt="SwiftTV v1.9.10 Quick Tools Vertical Bar" width="100%" />
       <br />
       <strong>Quick Tools Vertical Bar</strong>
       <br />
-      <sub>Press <strong>▲ Up</strong> from the 5-Action Menu for instant Screenshot, Screen Record, Number Pad, Screensaver, Display &amp; Picture, Recent Apps, Night Mode, Sound Output, and Wi-Fi.</sub>
+      <sub>Press <strong>▲ Up</strong> from the 5-Action Menu for 1-click Screenshot, Screen Record, Number Pad, Screensaver, Display &amp; Picture, Recent Apps, Night Mode, Sound Output, and Wi-Fi.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/media/ss-app-lock.png" alt="SwiftTV v1.9.10 Global 4-Digit App Lock PIN Guard" width="100%" />
+      <br />
+      <strong>Global 4-Digit App Lock PIN Guard</strong>
+      <br />
+      <sub>Protects locked apps everywhere (including Play Store &amp; TV Settings) with instant PIN verification and automatic close on wrong PIN.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="docs/media/demo-app-privacy.png" alt="SwiftTV v1.9.10 Global 4-Digit App Lock PIN Guard" width="100%" />
+      <img src="docs/media/ss-all-apps.png" alt="SwiftTV v1.9.10 Categorized All Apps Grid with Sideloaded Tab" width="100%" />
       <br />
-      <strong>Global App Lock &amp; Child-Safe Control Center</strong>
+      <strong>Categorized All Apps &amp; Sideloaded Tab</strong>
       <br />
-      <sub>4-digit PIN Guard protects locked apps everywhere (including Play Store &amp; TV Settings). Hide Control Center from the top bar and reveal it with 2× Right (▶) on Settings.</sub>
+      <sub>Clean All, Streaming, Live TV, Games, Tools, and Sideloaded filters right below the main dock with live 4K wallpaper behind it.</sub>
     </td>
   </tr>
 </table>
@@ -112,14 +125,14 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/media/demo-home.png" alt="SwiftTV Cinema Home Screen — Dark Mode" width="100%" />
+      <img src="docs/media/ss-home-dark.png" alt="SwiftTV Cinema Home Screen — 4K Wallpaper & Picks Tabs" width="100%" />
       <br />
-      <strong>Cinema Home Screen · Dark Mode &amp; Swift Motion</strong>
+      <strong>Cinema Home Screen · 4K Wallpapers &amp; Live Meters</strong>
       <br />
-      <sub>Fluid Swift poster &amp; dock glides, dynamic ambient colour glow, live RAM/Storage meters, Sideloaded category tab, and a full 6-app glass dock.</sub>
+      <sub>Fluid poster &amp; dock glides, live local weather &amp; clock, RAM/Storage meters, and zero ads.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="docs/media/demo-appletv.png" alt="SwiftTV Apple TV Mode" width="100%" />
+      <img src="docs/media/ss-apple-tv-mode.png" alt="SwiftTV Apple TV Mode" width="100%" />
       <br />
       <strong>Apple TV Mode · Per-App Smart Shelves</strong>
       <br />
@@ -128,50 +141,50 @@
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/media/demo-recents.png" alt="SwiftTV Frosted-Glass Recent Apps Bar" width="100%" />
-      <br />
-      <strong>Recent Apps · Frosted Glass &amp; Live RAM Gauge</strong>
-      <br />
-      <sub>Dock-sized recent app cards with live RAM health status, swipe-up close, and one-tap memory cleanup.</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="docs/media/demo-control-center.png" alt="SwiftTV Control Center" width="100%" />
+      <img src="docs/media/ss-control-center.png" alt="SwiftTV Control Center Drawer" width="100%" />
       <br />
       <strong>Control Center · Instant TV Controls</strong>
       <br />
       <sub>Clear RAM, set background app limits, switch Home modes, toggle Light/Dark Appearance, or launch Screensaver without leaving Home.</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center">
-      <img src="docs/media/demo-screensaver.png" alt="SwiftTV 4K Wallpaper Screensaver" width="100%" />
+      <img src="docs/media/ss-settings.png" alt="SwiftTV Settings Menu" width="100%" />
       <br />
-      <strong>4K Wallpaper Screensaver · 0 MB Idle RAM</strong>
+      <strong>Clean Settings · Setup Guide &amp; Performance First</strong>
       <br />
-      <sub>Curated 4K landscapes every minute from Reddit &amp; open feeds, 5 offline wallpapers, and clean clock styles.</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="docs/media/demo-weather.png" alt="SwiftTV Local Weather Forecast" width="100%" />
-      <br />
-      <strong>Local Weather · Device-Permission Accuracy</strong>
-      <br />
-      <sub>Pinpoint local area names using native Android TV location permission, hourly &amp; 7-day forecast, UV, humidity, and 0 MB idle RAM.</sub>
+      <sub>Guided Setup, Performance &amp; Memory, Remote Buttons, Dock &amp; 5-Action Menu, Mouse Mode, and App Hide &amp; Lock in one clean drawer.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/media/demo-setup.png" alt="SwiftTV Guided Setup — Step 4 All-in-One Remote Mapping" width="100%" />
+      <img src="docs/media/ss-recent-apps.png" alt="SwiftTV Recent Apps Bar with Live RAM Gauge" width="100%" />
       <br />
-      <strong>Guided Setup · Focused All-in-One Remote Mapping</strong>
+      <strong>Recent Apps · Frosted Glass &amp; Live RAM Gauge</strong>
       <br />
-      <sub>Smoked glass &amp; emerald setup configures Default Home, Accessibility, 4K Screensaver, and optional All-in-One Remote Button presets (Preset 1, Preset 2, or Custom) in seconds.</sub>
+      <sub>Dock-sized recent app cards with real-time RAM usage bar, swipe-up close, and one-tap memory cleanup.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="docs/media/demo-dialpad.png" alt="SwiftTV IPTV Dial Pad" width="100%" />
+      <img src="docs/media/ss-hdmi-inputs.png" alt="SwiftTV Quick HDMI & Live TV Input Switcher" width="100%" />
       <br />
-      <strong>IPTV Dial Pad · No ADB or Root Needed</strong>
+      <strong>Instant HDMI &amp; Input Switcher</strong>
       <br />
-      <sub>Summon an auto-hiding 0–9 channel keypad with favorites inside TiviMate, OTT Navigator, Smarters &amp; more.</sub>
+      <sub>Switch between HDMI 1/2/3, AV, and Live TV directly from the top bar without digging through TV menus.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/media/ss-screensaver.png" alt="SwiftTV 4K Ambient Screensaver — Architecture" width="100%" />
+      <br />
+      <strong>4K Ambient Screensaver · Architecture &amp; Art</strong>
+      <br />
+      <sub>Curated 4K Wikimedia &amp; Reddit photography with subtle live clock and local weather at 0 MB idle RAM.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/media/ss-screensaver-wildlife.png" alt="SwiftTV 4K Ambient Screensaver — Wildlife" width="100%" />
+      <br />
+      <strong>4K Ambient Screensaver · Nature &amp; Wildlife</strong>
+      <br />
+      <sub>Smooth automatic wallpaper rotation every minute plus 5 cached offline 4K wallpapers.</sub>
     </td>
   </tr>
 </table>
