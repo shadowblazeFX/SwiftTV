@@ -207,6 +207,6 @@
     Created and maintained by <a href="https://github.com/shadowblazeFX"><strong>shadowblazeFX</strong></a> · Copyright © 2026 shadowblazeFX. <strong>All Rights Reserved.</strong>
   </p>
   <p>
-    <sub><a href="PRIVACY.md">Privacy Policy</a> &nbsp;·&nbsp; Open-source notices: <code>THIRD_PARTY_NOTICES.md</code></sub>
+    <sub><a href="PRIVACY.md">Privacy Policy</a> &nbsp;·&nbsp; Open-source notices available in-app (Settings → About)</sub>
   </p>
 </div>
