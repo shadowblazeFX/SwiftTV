@@ -29,7 +29,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/shadowblazeFX/SwiftTV/releases/latest"><strong>Download v2.1.0 APK</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/shadowblazeFX/SwiftTV/releases/latest"><strong>Download v2.1.1 APK</strong></a> &nbsp;·&nbsp;
   <a href="#demo"><strong>Demo</strong></a> &nbsp;·&nbsp;
   <a href="#screenshots"><strong>Screenshots</strong></a> &nbsp;·&nbsp;
   <a href="#features"><strong>Features</strong></a> &nbsp;·&nbsp;
@@ -191,10 +191,10 @@
 
 ## Installation
 
-1. Download **`SwiftTV-v2.1.0.apk`** from [**GitHub Releases**](https://github.com/shadowblazeFX/SwiftTV/releases/latest).
+1. Download **`SwiftTV-v2.1.1.apk`** from [**GitHub Releases**](https://github.com/shadowblazeFX/SwiftTV/releases/latest).
 2. Install on your Android TV or Google TV via **Downloader**, **Send Files to TV**, USB drive, or ADB:
    ```bash
-   adb install -r SwiftTV-v2.1.0.apk
+   adb install -r SwiftTV-v2.1.1.apk
    ```
 3. Open **SwiftTV** and complete the quick 4-step guided setup.
 
